@@ -7,10 +7,10 @@ pipeline {
  
     environment {
         // ── Replace <Server1-Private-IP> with your actual Server 1 IP ──
-        SONAR_URL      = 'http://98.88.25.142:9000'
-        NEXUS_URL      = 'http://98.88.25.142:8081'
+        SONAR_URL      = 'http://13.210.66.2:9000'
+        NEXUS_URL      = 'http://13.210.66.2:8081'
         NEXUS_REPO     = 'maven-snapshots'
-        TOMCAT_URL     = 'http://98.88.25.142:8080'
+        TOMCAT_URL     = 'http://13.210.66.2:8080'
         ARTIFACT_ID    = 'aarvitex-webapp'
         GROUP_ID       = 'com.aarvitex'
         VERSION        = '1.0-SNAPSHOT'
@@ -24,7 +24,7 @@ pipeline {
             steps {
                 git branch: 'master',
                     credentialsId: 'github-creds',
-                    url: 'https://github.com/Aarvitexsathya/aarvitex-webapp.git'
+                    url: 'https://github.com/hemanthnanduriii/aarvitex-webapp.git'
             }
         }
  
@@ -43,7 +43,7 @@ pipeline {
         // ═══ STAGE 3: SONARQUBE ANALYSIS ═══
         stage('SonarQube Analysis') {
             steps {
-                withSonarQubeEnv('SonarQube') {
+                withSonarQubeEnv('sonarqube') {
                     sh '''
                         mvn sonar:sonar \\
                           -Dsonar.projectKey=aarvitex-webapp \\
