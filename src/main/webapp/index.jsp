@@ -240,7 +240,7 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-tag">DevOps Training — Live Demo App</div>
-    <h1>Welcome to<br/><span class="highlight">Aarvitex WebApp</span></h1>
+    <h1>Welcome to<br/><span class="highlight">Aarvitex WebApp hemanth nand</span></h1>
     <p>
       This Java web application is your learning companion through the entire
       DevOps pipeline — from Maven build to Kubernetes deployment.
